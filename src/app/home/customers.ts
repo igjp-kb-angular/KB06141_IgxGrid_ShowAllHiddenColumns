@@ -1,5 +1,5 @@
+// 元のサンプルのデータ
 export const DATA = [
-    // tslint:disable:max-line-length
     {
         ID: "ALFKI",
         CompanyName: "Alfreds Futterkiste",
